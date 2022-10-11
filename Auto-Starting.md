@@ -1,0 +1,1 @@
+If you want to have CharlieOSX autostart at boot, you are in the right place.
