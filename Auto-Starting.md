@@ -1,1 +1,1 @@
-If you want to have CharlieOSX autostart at boot, you are in the right place.
+If you want to have CharlieOSX autostart at boot, you are in the right place. Run `echo "@reboot /home/robot/autostart.py" | sudo crontab -e` and restart. It should work.
